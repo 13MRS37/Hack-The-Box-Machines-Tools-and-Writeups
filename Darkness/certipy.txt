@@ -1,0 +1,1290 @@
+[*] Finding certificate templates
+[*] Found 33 certificate templates
+[*] Finding certificate authorities
+[*] Found 1 certificate authority
+[*] Found 11 enabled certificate templates
+[*] Finding issuance policies
+[*] Found 13 issuance policies
+[*] Found 0 OIDs linked to templates
+[*] Retrieving CA configuration for 'DARKNESS-CA' via RRP
+[!] Failed to connect to remote registry. Service should be starting now. Trying again...
+[*] Successfully retrieved CA configuration for 'DARKNESS-CA'
+[*] Checking web enrollment for CA 'DARKNESS-CA' @ 'DC01.DARKNESS.HTB'
+[!] Error checking web enrollment: timed out
+[!] Use -debug to print a stacktrace
+[*] Enumeration output:
+Certificate Authorities
+  0
+    CA Name                             : DARKNESS-CA
+    DNS Name                            : DC01.DARKNESS.HTB
+    Certificate Subject                 : CN=DARKNESS-CA, DC=DARKNESS, DC=HTB
+    Certificate Serial Number           : 1E1B8851AA5F65AE43B31D2BBB9C9F8A
+    Certificate Validity Start          : 2026-11-26 02:45:42+00:00
+    Certificate Validity End            : 2126-11-26 02:55:42+00:00
+    Web Enrollment
+      HTTP
+        Enabled                         : False
+      HTTPS
+        Enabled                         : False
+    User Specified SAN                  : Disabled
+    Request Disposition                 : Issue
+    Enforce Encryption for Requests     : Enabled
+    Active Policy                       : CertificateAuthority_MicrosoftDefault.Policy
+    Permissions
+      Owner                             : DARKNESS.HTB\Administrators
+      Access Rights
+        ManageCa                        : DARKNESS.HTB\Administrators
+                                          DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        ManageCertificates              : DARKNESS.HTB\Administrators
+                                          DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Enroll                          : DARKNESS.HTB\Authenticated Users
+Certificate Templates
+  0
+    Template Name                       : KerberosAuthentication
+    Display Name                        : Kerberos Authentication
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDomainDns
+                                          SubjectAltRequireDns
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+                                          Server Authentication
+                                          Smart Card Logon
+                                          KDC Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 29219 days
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-26T02:55:44+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Enterprise Read-only Domain Controllers
+                                          DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+        Write Property AutoEnroll       : DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+  1
+    Template Name                       : OCSPResponseSigning
+    Display Name                        : OCSP Response Signing
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+                                          SubjectRequireDnsAsCn
+    Enrollment Flag                     : AddOcspNocheck
+                                          Norevocationinfoinissuedcerts
+    Extended Key Usage                  : OCSP Signing
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    RA Application Policies             : msPKI-Asymmetric-Algorithm`PZPWSTR`RSA`msPKI-Hash-Algorithm`PZPWSTR`SHA1`msPKI-Key-Security-Descriptor`PZPWSTR`D:P(A;;FA;;;BA)(A;;FA;;;SY)(A;;GR;;;S-1-5-80-3804348527-3718992918-2141599610-3686422417-2726379419)`msPKI-Key-Usage`DWORD`2`
+    Authorized Signatures Required      : 0
+    Schema Version                      : 3
+    Validity Period                     : 2 weeks
+    Renewal Period                      : 2 days
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  2
+    Template Name                       : RASAndIASServer
+    Display Name                        : RAS and IAS Server
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+                                          SubjectRequireCommonName
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+                                          Server Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\RAS and IAS Servers
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\RAS and IAS Servers
+  3
+    Template Name                       : Workstation
+    Display Name                        : Workstation Authentication
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Computers
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Computers
+                                          DARKNESS.HTB\Enterprise Admins
+  4
+    Template Name                       : DirectoryEmailReplication
+    Display Name                        : Directory Email Replication
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDirectoryGuid
+                                          SubjectAltRequireDns
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+                                          AutoEnrollment
+    Extended Key Usage                  : Directory Service Email Replication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Enterprise Read-only Domain Controllers
+                                          DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+        Write Property AutoEnroll       : DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+  5
+    Template Name                       : DomainControllerAuthentication
+    Display Name                        : Domain Controller Authentication
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+                                          Server Authentication
+                                          Smart Card Logon
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Enterprise Read-only Domain Controllers
+                                          DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+        Write Property AutoEnroll       : DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+  6
+    Template Name                       : KeyRecoveryAgent
+    Display Name                        : Key Recovery Agent
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PendAllRequests
+                                          PublishToKraContainer
+                                          AutoEnrollment
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : Key Recovery Agent
+    Requires Manager Approval           : True
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  7
+    Template Name                       : CAExchange
+    Display Name                        : CA Exchange
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+    Extended Key Usage                  : Private Key Archival
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 1 week
+    Renewal Period                      : 1 day
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  8
+    Template Name                       : CrossCA
+    Display Name                        : Cross Certification Authority
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : True
+    Any Purpose                         : True
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Enrollment Flag                     : PublishToDs
+    Private Key Flag                    : ExportableKey
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    RA Application Policies             : Qualified Subordination
+    Authorized Signatures Required      : 1
+    Schema Version                      : 2
+    Validity Period                     : 5 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  9
+    Template Name                       : ExchangeUserSignature
+    Display Name                        : Exchange Signature Only
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Extended Key Usage                  : Secure Email
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  10
+    Template Name                       : ExchangeUser
+    Display Name                        : Exchange User
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : Secure Email
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  11
+    Template Name                       : CEPEncryption
+    Display Name                        : CEP Encryption
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : True
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Extended Key Usage                  : Certificate Request Agent
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  12
+    Template Name                       : OfflineRouter
+    Display Name                        : Router (Offline request)
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Extended Key Usage                  : Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  13
+    Template Name                       : IPSECIntermediateOffline
+    Display Name                        : IPSec (Offline request)
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Extended Key Usage                  : IP security IKE intermediate
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  14
+    Template Name                       : IPSECIntermediateOnline
+    Display Name                        : IPSec
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+                                          SubjectRequireDnsAsCn
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : IP security IKE intermediate
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Computers
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Computers
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+  15
+    Template Name                       : SubCA
+    Display Name                        : Subordinate Certification Authority
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : True
+    Any Purpose                         : True
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Private Key Flag                    : ExportableKey
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 5 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  16
+    Template Name                       : CA
+    Display Name                        : Root Certification Authority
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : True
+    Any Purpose                         : True
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Private Key Flag                    : ExportableKey
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 5 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  17
+    Template Name                       : WebServer
+    Display Name                        : Web Server
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Extended Key Usage                  : Server Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  18
+    Template Name                       : DomainController
+    Display Name                        : Domain Controller
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDirectoryGuid
+                                          SubjectAltRequireDns
+                                          SubjectRequireDnsAsCn
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+                                          AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+                                          Server Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Enterprise Read-only Domain Controllers
+                                          DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Controllers
+                                          DARKNESS.HTB\Enterprise Admins
+                                          DARKNESS.HTB\Enterprise Domain Controllers
+  19
+    Template Name                       : Machine
+    Display Name                        : Computer
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+                                          SubjectRequireDnsAsCn
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+                                          Server Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Computers
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Computers
+                                          DARKNESS.HTB\Enterprise Admins
+    [+] User Enrollable Principals      : DARKNESS.HTB\Domain Computers
+    [*] Remarks
+      ESC2 Target Template              : Template can be targeted as part of ESC2 exploitation. This is not a vulnerability by itself. See the wiki for more details. Template has schema version 1.
+      ESC3 Target Template              : Template can be targeted as part of ESC3 exploitation. This is not a vulnerability by itself. See the wiki for more details. Template has schema version 1.
+  20
+    Template Name                       : MachineEnrollmentAgent
+    Display Name                        : Enrollment Agent (Computer)
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : True
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireDns
+                                          SubjectRequireDnsAsCn
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Certificate Request Agent
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  21
+    Template Name                       : EnrollmentAgentOffline
+    Display Name                        : Exchange Enrollment Agent (Offline request)
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : True
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Extended Key Usage                  : Certificate Request Agent
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  22
+    Template Name                       : EnrollmentAgent
+    Display Name                        : Enrollment Agent
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : True
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Certificate Request Agent
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 2 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  23
+    Template Name                       : CTLSigning
+    Display Name                        : Trust List Signing
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Microsoft Trust List Signing
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  24
+    Template Name                       : CodeSigning
+    Display Name                        : Code Signing
+    Enabled                             : False
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Code Signing
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  25
+    Template Name                       : EFSRecovery
+    Display Name                        : EFS Recovery Agent
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          AutoEnrollment
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : File Recovery
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 5 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  26
+    Template Name                       : Administrator
+    Display Name                        : Administrator
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectAltRequireEmail
+                                          SubjectRequireEmail
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+                                          AutoEnrollment
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : Microsoft Trust List Signing
+                                          Encrypting File System
+                                          Secure Email
+                                          Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  27
+    Template Name                       : EFS
+    Display Name                        : Basic EFS
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : False
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+                                          AutoEnrollment
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : Encrypting File System
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+    [+] User Enrollable Principals      : DARKNESS.HTB\Domain Users
+  28
+    Template Name                       : SmartcardLogon
+    Display Name                        : Smartcard Logon
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Extended Key Usage                  : Client Authentication
+                                          Smart Card Logon
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  29
+    Template Name                       : ClientAuth
+    Display Name                        : Authenticated Session
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+  30
+    Template Name                       : SmartcardUser
+    Display Name                        : Smartcard User
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectAltRequireEmail
+                                          SubjectRequireEmail
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+    Extended Key Usage                  : Secure Email
+                                          Client Authentication
+                                          Smart Card Logon
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+  31
+    Template Name                       : UserSignature
+    Display Name                        : User Signature Only
+    Enabled                             : False
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectAltRequireEmail
+                                          SubjectRequireEmail
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : AutoEnrollment
+    Extended Key Usage                  : Secure Email
+                                          Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+  32
+    Template Name                       : User
+    Display Name                        : User
+    Certificate Authorities             : DARKNESS-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectAltRequireEmail
+                                          SubjectRequireEmail
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+                                          AutoEnrollment
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : Encrypting File System
+                                          Secure Email
+                                          Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 1
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2026-11-24T16:52:19+00:00
+    Template Last Modified              : 2026-11-24T16:52:19+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+      Object Control Permissions
+        Owner                           : DARKNESS.HTB\Enterprise Admins
+        Full Control Principals         : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Owner Principals          : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Dacl Principals           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Enterprise Admins
+        Write Property Enroll           : DARKNESS.HTB\Domain Admins
+                                          DARKNESS.HTB\Domain Users
+                                          DARKNESS.HTB\Enterprise Admins
+    [+] User Enrollable Principals      : DARKNESS.HTB\Domain Users
+    [*] Remarks
+      ESC2 Target Template              : Template can be targeted as part of ESC2 exploitation. This is not a vulnerability by itself. See the wiki for more details. Template has schema version 1.
+      ESC3 Target Template              : Template can be targeted as part of ESC3 exploitation. This is not a vulnerability by itself. See the wiki for more details. Template has schema version 1.
