@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<IATA_AIDX_FlightLegNotifRQ>
+  <Originator Code="HTB-TRIGGER"/>
+  <FlightLeg><LegIdentifier><FlightNumber>990022</FlightNumber></LegIdentifier>

